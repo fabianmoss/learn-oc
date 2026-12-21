@@ -56,3 +56,5 @@ Routing uses `#/` hashes so the site works on GitHub Pages without server rewrit
 ## Deployment
 
 `.github/workflows/deploy.yml` builds and deploys `dist/` to GitHub Pages on pushes to `main`. The workflow runs `actions/configure-pages` with `enablement: true` so it can enable Pages automatically. If organization policy blocks that API call, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions** manually and re-run the workflow.
+
+> On GitHub Free, Pages for a private repository is not available — the repository must be public (or the account needs a plan that supports private Pages). The site is published at <https://fabianmoss.github.io/learn-oc/>.
