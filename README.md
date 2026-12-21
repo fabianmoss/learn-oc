@@ -55,4 +55,4 @@ Routing uses `#/` hashes so the site works on GitHub Pages without server rewrit
 
 ## Deployment
 
-`.github/workflows/deploy.yml` builds and deploys `dist/` to GitHub Pages on pushes to `main`. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
+`.github/workflows/deploy.yml` builds and deploys `dist/` to GitHub Pages on pushes to `main`. The workflow runs `actions/configure-pages` with `enablement: true` so it can enable Pages automatically. If organization policy blocks that API call, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions** manually and re-run the workflow.
